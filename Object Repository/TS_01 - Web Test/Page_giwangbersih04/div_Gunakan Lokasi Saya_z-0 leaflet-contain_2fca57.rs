@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Gunakan Lokasi Saya_z-0 leaflet-contain_2fca57</name>
+   <tag></tag>
+   <elementGuidId>0b3ec8ab-57eb-42f5-8b2c-1f10eb751070</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.z-0.leaflet-container.leaflet-touch.leaflet-fade-anim.leaflet-grab.leaflet-touch-drag.leaflet-touch-zoom</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='root']/div[2]/main/div/div/div[2]/div[2]/div[2]/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^\+− Leaflet \| © OpenStreetMap contributors$/ >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>994bfdce-b7ab-4814-9729-7319dbbd758e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>z-0 leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom</value>
+      <webElementGuid>763eb853-6e10-42c2-85f4-e4e20c9e06c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>17623309-cdea-42aa-acf1-d71ed7c3817e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>+− Leaflet | © OpenStreetMap contributors</value>
+      <webElementGuid>60b6f37b-4673-4a02-bd64-563f2cc0f6cc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;root&quot;)/div[@class=&quot;min-h-screen bg-background&quot;]/main[@class=&quot;flex-1&quot;]/div[@class=&quot;container mx-auto px-4 lg:px-8 py-8&quot;]/div[@class=&quot;max-w-4xl mx-auto space-y-8&quot;]/div[@class=&quot;grid grid-cols-1 lg:grid-cols-2 gap-8&quot;]/div[@class=&quot;rounded-lg border bg-card text-card-foreground shadow-sm&quot;]/div[@class=&quot;p-6 pt-0 space-y-4&quot;]/div[@class=&quot;w-full h-64 md:h-96 rounded-lg overflow-hidden shadow-lg border&quot;]/div[@class=&quot;z-0 leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom&quot;]</value>
+      <webElementGuid>334aabbb-420f-41b7-9ee9-ce207a6e5ca1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='root']/div[2]/main/div/div/div[2]/div[2]/div[2]/div/div</value>
+      <webElementGuid>049eb053-651c-42ed-9a4b-3d1ac73bafb9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Gunakan Lokasi Saya'])[1]/following::div[2]</value>
+      <webElementGuid>46383123-86b7-4533-ab6c-f5b4424060ae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tentukan Lokasi Penjemputan'])[1]/following::div[3]</value>
+      <webElementGuid>3be9e4d2-2943-42cd-802c-f2555ad70353</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div[2]/div/div</value>
+      <webElementGuid>7419cd1e-07d5-461d-91e7-ba73e23be8e9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '+− Leaflet | © OpenStreetMap contributors' or . = '+− Leaflet | © OpenStreetMap contributors')]</value>
+      <webElementGuid>6a682acc-e1c6-4b0b-80bb-974f850583b9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
